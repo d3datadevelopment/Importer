@@ -38,17 +38,17 @@ class InstallRoutine extends d3install_updatebase
     /**
      * @var string
      */
-    public $sModVersion = '6.1.2.0';
+    public $sModVersion = '6.1.2.1';
     /**
      * @var string
      */
     public $sBaseConf = '--------------------------------------------------------------------------------
-9fQv2==amd6amFNeGRpT1paOWs0ZWdjeis0dEpkeCsyRWlraEpXOG1YRmhKbE9Ed2hUME1udzFaNmZDY
-0dBS1lMSVlhaFFzZWkvNmdqR0g5NWk1MzBpZzBabXZtN1RRTEphaXpRMlRFYlpMS1RDSjhhaVcxSFMzU
-EFLQUdMQVUvSkoxbXYyVko0TzdyZEdxNFhiUUdqbWFwT2ZuSnl5b3dEb1pwS25UaW5TeklMcURPaTdlN
-k5GbXpQRGgvM0d0djhndXE2ZlpxdmdhZnZrL3FFUXEwc2JJb3pvN0JRZXF2cnZLQS9lTjBJVExCMkJkT
-mtjeGIvR3UzU05nanhZNWExN0RZZnFIVUkzQWZLVGFpZjdtSTJxQ0JpMkM3bG1iR3NPclNNdzFYNEg5V
-290N1BaY3hsYnFqWHRsNEhLTmdKL2RCRUFIN2QyTURoN0tweFRwS3F6bXQ2SDh3PT0=
+NQkv2==R0ExOTNiNUJFRWxiSXN2U2ZIeWJ2VWFzMGRLV0lRTngxU3pNU3dRRFhsd2thUzFFbVBVeXpaY
+XBGUWczU2VYSkNscVA5cDEwcjh3cjZMZ0FtZzQ0bWtCTmZIWDhuS0ZXc1ErVnpTbkJxUTNXL09NWEZsR
+jZzZkJzUi9mQlhjaXkwUklCSy85d2JrbFhkWnFabDlENFNUY0hPT3hmQ2QrTENnOUE4bjJ0MlJTdG9nN
+WlUZWZ4Z2RrUzQ2WUZJUmhLbkNOcmw3WTZOTkZxUUVRdFExMTR5cm42UTJwQnJTWE9EUW1wUjVzUDByU
+0hvd3FxS1pGei9GMkNydGJMeTBLR041Nk9FTTUrTmFNM2NHbUFQR3ZZYzFhWXNGNmtxemdGbm1ST0NMa
+1EvQmw1YzNTb2t6bWQ5a2lZZU1SWGVmZlpYeGtWWHlXSno4a3BhbWlVUlhQbGZnPT0=
 --------------------------------------------------------------------------------';
     /**
      * @var string
@@ -61,7 +61,7 @@ mtjeGIvR3UzU05nanhZNWExN0RZZnFIVUkzQWZLVGFpZjdtSTJxQ0JpMkM3bG1iR3NPclNNdzFYNEg5V
     /**
      * @var string
      */
-    public $sMinModCfgVersion = '7.0.0.0';
+    public $sMinModCfgVersion = '7.1.1.0';
     /**
      * Standardwerte für checkFields(), _addTable() und fixFields()
      * @var array

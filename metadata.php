@@ -51,7 +51,7 @@ $aModule = [
         'en' => 'n/a',
     ],
     'thumbnail'      => 'picture.svg',
-    'version'        => '6.1.2.0',
+    'version'        => '6.1.2.1',
     'author'         => 'D&sup3; Data Development, Inh. Thomas Dartsch',
     'email'          => 'support@shopmodule.com',
     'url'            => 'https://www.oxidmodule.com/',
