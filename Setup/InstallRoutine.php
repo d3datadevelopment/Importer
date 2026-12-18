@@ -38,17 +38,17 @@ class InstallRoutine extends d3install_updatebase
     /**
      * @var string
      */
-    public $sModVersion = '6.1.2.1';
+    public $sModVersion = '6.1.3.0';
     /**
      * @var string
      */
     public $sBaseConf = '--------------------------------------------------------------------------------
-NQkv2==R0ExOTNiNUJFRWxiSXN2U2ZIeWJ2VWFzMGRLV0lRTngxU3pNU3dRRFhsd2thUzFFbVBVeXpaY
-XBGUWczU2VYSkNscVA5cDEwcjh3cjZMZ0FtZzQ0bWtCTmZIWDhuS0ZXc1ErVnpTbkJxUTNXL09NWEZsR
-jZzZkJzUi9mQlhjaXkwUklCSy85d2JrbFhkWnFabDlENFNUY0hPT3hmQ2QrTENnOUE4bjJ0MlJTdG9nN
-WlUZWZ4Z2RrUzQ2WUZJUmhLbkNOcmw3WTZOTkZxUUVRdFExMTR5cm42UTJwQnJTWE9EUW1wUjVzUDByU
-0hvd3FxS1pGei9GMkNydGJMeTBLR041Nk9FTTUrTmFNM2NHbUFQR3ZZYzFhWXNGNmtxemdGbm1ST0NMa
-1EvQmw1YzNTb2t6bWQ5a2lZZU1SWGVmZlpYeGtWWHlXSno4a3BhbWlVUlhQbGZnPT0=
+yH3v2==RURVaTlwdDlNNFBLS1IwemZkU2RKOUVtSU9SOHYzVE05enJtQmNtekRtbExlSExEejlnektZU
+0ppemZGY215QjVsYVVwZEVLQWRWWDNFckJIVE9odE9CejEzVVdXdHVTblJyWDZIK2lRdFhsbEFPRCthd
+ThwdUNDcmxCVnN2aFBkUU91eU85N1ZwWXhmT1c5YW9pZ1VrK1Z0Y1o1RU9zUWc1akJrRXhST2dENTk5Z
+UdSWUF0bUp2bUgyWFpTOFRUUUJLV1FLSCszSkt4Vm5PQWs4WnpFRGZLaFdnTXhxOTM4U1pFZVZTb1hab
+FJhR1A0aHd5TSs0dXl6cXY0MTQ5bVhaV3ZLVzQ1aWNnNk9xRXJ0OHduYk1LZHB3bnp2ZTVrLzV2MTVre
+jhrdUFZOHJybHVIcXV2eU9xRG43WnJUaE5xbGdGMHRYbEY5dUhJbE9DWHFGRzB3PT0=
 --------------------------------------------------------------------------------';
     /**
      * @var string

@@ -36,14 +36,13 @@ use D3\ModCfg\Application\Model\Install\d3install;
  * Metadata version
  */
 $sMetadataVersion = '2.0';
-$sLogo = '<img src="https://logos.oxidmodule.com/d3logo.svg" alt="(D3)" style="height:1em;width:1em"> ';
 
 /**
  * Module information
  */
 $aModule = [
     'id'             => 'd3importer',
-    'title'          => $sLogo . 'Importer',
+    'title'          => '(D3) Importer',
     'description'    => [
         'de' => 'Umfangreiche Importm&ouml;glichkeiten der Artikel inkl. dem Import von Bildern, '
             . 'sowie alle Datenfelder von Artikeln, Kategorien, Crossselling, Attribute, '
@@ -51,7 +50,7 @@ $aModule = [
         'en' => 'n/a',
     ],
     'thumbnail'      => 'picture.svg',
-    'version'        => '6.1.2.1',
+    'version'        => '6.1.3.0',
     'author'         => 'D&sup3; Data Development, Inh. Thomas Dartsch',
     'email'          => 'support@shopmodule.com',
     'url'            => 'https://www.oxidmodule.com/',

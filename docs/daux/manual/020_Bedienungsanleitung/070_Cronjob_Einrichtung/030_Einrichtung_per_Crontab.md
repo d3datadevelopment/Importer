@@ -15,7 +15,7 @@ und der "Nach Import" Funktion "Alle Artikel deaktivieren" ausgeführt.
 Die Zeitangabe entspricht "jeden Tag um Mitternacht": 0 0 * * * 
  
 Bei `pfad/zu/php` sollte die vom Shop verwendete PHP Version genutzt werden.  
-Bspw.: /usr/local/php7.2/bin/php 
+Bspw.: /usr/local/php8/bin/php
 ```
 0 0 * * * pfad/zu/php {Shoproot}/source/out/modules/d3importer/d3_importer_cron.php smf5cf2bb7668594e9e7c37a7698f725 inactive
 ```

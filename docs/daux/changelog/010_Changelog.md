@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://git.d3data.de/D3Private/Importer/compare/6.1.2.1...rel_6.x)
 
+## [6.1.3.0](https://git.d3data.de/D3Private/Importer/compare/6.1.2.1...6.1.3.0) - 2026-12-02
+### Added
+- support for OXID 7.6
+
 ## [6.1.2.1](https://git.d3data.de/D3Private/Importer/compare/6.1.2.0...6.1.2.1) - 2026-09-16
 ### Fixed
 - load importer article data language-independently, prevents data loss in multilingual objects
